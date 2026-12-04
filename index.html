@@ -13,7 +13,7 @@
 <meta name="application-name" content="DQ-Mathe-Cockpit">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
-<title>Mathematik – Alle AS | JDBK · DQ · Kaufm. Fachabi · v60</title>
+<title>Mathematik – Alle AS | JDBK · DQ · Kaufm. Fachabi · v61</title>
 <style>
 /* v51 · Systemschriften statt Google Fonts (kein Abruf im Netz, funktioniert offline) */
 @font-face{font-family:'Source Sans 3';font-weight:300 500;font-style:normal;src:local('Segoe UI'),local('Helvetica Neue'),local('Roboto'),local('Arial')}
@@ -2023,7 +2023,7 @@ code, pre, .mono { font-family: 'JetBrains Mono', 'Courier New', monospace; }
     <div class="nav-link nav-sub" onclick="go('as5t1')" id="nl-as5t1"><span class="icon">📖</span> Theorie<span class="nav-badge" id="nb-as5t1"></span></div>
     <div class="nav-link nav-sub" onclick="go('as5x1')" id="nl-as5x1"><span class="icon">✏️</span> Übungen<span class="nav-badge" id="nb-as5x1"></span></div>
   </div>
-  <div class="nav-foot">Joseph-DuMont-Berufskolleg Köln<br>Doppelqualifikation · GHT / RET · Fachabi<br>Version 60</div>
+  <div class="nav-foot">Joseph-DuMont-Berufskolleg Köln<br>Doppelqualifikation · GHT / RET · Fachabi<br>Version 61</div>
 </nav>
 <div class="main">
 <div class="topbar">
@@ -2043,16 +2043,16 @@ code, pre, .mono { font-family: 'JetBrains Mono', 'Courier New', monospace; }
     <p style="font-size:.98rem;color:var(--muted);max-width:620px">Alle vier Anforderungssituationen auf einen Blick – für Groß-/Außenhandelskaufleute und Rechtsanwaltsfachangestellte auf dem Weg zum kaufmännischen Fachabi.</p>
   </div>
 
-  <!-- ── v60: Neuerungen dieser Version (wird mit jeder Version ersetzt) ── -->
+  <!-- ── v61: Neuerungen dieser Version (wird mit jeder Version ersetzt) ── -->
   <div class="box box-hint news-box" id="newsBox">
-    <div class="box-label">📣 Neu in Version 60</div>
+    <div class="box-label">📣 Neu in Version 61</div>
     <ul>
-      <li><strong>Drucken geht wieder:</strong> Die Druckansicht funktioniert wieder. Du kannst Seiten ausdrucken oder als PDF speichern.</li>
-      <li><strong>„Jetzt sichern“ speichert wieder eine Datei:</strong> Am Computer landet sie in „Downloads“ oder in deinem Sicherungsordner, auf dem iPhone wählst du „In Dateien sichern“.</li>
-      <li><strong>Am Computer mit Chrome oder Edge</strong> kannst du wieder einen festen Sicherungsordner festlegen. Dann sichert das Cockpit von selbst.</li>
+      <li><strong>Der gemischte Trainer füllt jetzt deinen Nochmal-Stapel:</strong> Beantwortest du dort eine Frage falsch, landet die passende Übungsaufgabe aus dem Kapitel auf deinem Stapel.</li>
+      <li><strong>Leer gelassene Fragen zählen nicht.</strong> Nur was du wirklich beantwortet hast, kommt auf den Stapel.</li>
+      <li>Wie immer gilt: <strong>Zweimal hintereinander richtig</strong>, dann fliegt die Aufgabe vom Stapel.</li>
     </ul>
     <p class="app59-state" id="app59State"></p>
-    <div class="sd-hint-btns"><button type="button" class="btn btn-go" id="app59Install" hidden>📲 Als App installieren</button><button type="button" class="btn btn-ghost" onclick="bkNow()">💾 Jetzt sichern</button></div>
+    <div class="sd-hint-btns"><button type="button" class="btn btn-go" onclick="go('mix')">🎲 Zum Trainer</button><button type="button" class="btn btn-ghost" onclick="go('stack')">🔁 Zum Stapel</button><button type="button" class="btn btn-go" id="app59Install" hidden>📲 Als App installieren</button><button type="button" class="btn btn-ghost" onclick="bkNow()">💾 Jetzt sichern</button></div>
   </div>
 
   <!-- ── v47: Hinweis „Selbst denken“ (nur bis zum ersten Besuch) ── -->
@@ -9636,7 +9636,7 @@ RE = (7  4)
   Verweise auf YouTube-Inhalte erfolgen als externe Links; das JDBK ist nicht für die Inhalte Dritter verantwortlich.
   Erstellt von Jens Keßler. Nicht-kommerzielle Verwendung im schulischen Kontext.<br>
   📧 Hinweise und Korrekturen bitte an Jens Keßler. ·
-  <em>Version 60 · Stand: Dezember 2026 · Alle Angaben ohne Gewähr · Bildungsplan: <a href="https://www.berufsbildung.nrw.de" target="_blank" rel="noopener">berufsbildung.nrw.de</a></em><br>
+  <em>Version 61 · Stand: Dezember 2026 · Alle Angaben ohne Gewähr · Bildungsplan: <a href="https://www.berufsbildung.nrw.de" target="_blank" rel="noopener">berufsbildung.nrw.de</a></em><br>
   <strong>Hinweis zur Datenerhebung (AS1 · Kooperativ):</strong> Die dort vorgeschlagene Klassenumfrage erfasst ausschließlich anonyme, nicht-sensible Merkmale. Es werden keine Namen, keine besonderen Kategorien personenbezogener Daten (Art. 9 DSGVO) und keine Betriebsgeheimnisse erhoben; die Teilnahme ist freiwillig und die Erhebungsbögen werden nach der Auswertung vernichtet.
 </div>
 
@@ -18533,7 +18533,7 @@ function br57Later() { BR57.later = Date.now() + 10 * 60 * 1000; br57Check(); tr
    alle anderen Speicherschlüssel unverändert.
 ═══════════════════════════════════════════════════════════ */
 (function () {
-  const APP_VER = '60';
+  const APP_VER = '61';
   let inFrame = true; try { inFrame = window.self !== window.top; } catch (e) {}
   const HOSTED = /^https?:$/.test(location.protocol) && !window.claude && !inFrame;
   const STANDALONE = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
@@ -18625,6 +18625,71 @@ function br57Later() { BR57.later = Date.now() + 10 * 60 * 1000; br57Check(); tr
   }).catch(() => {});
 })();
 </script>
+
+<script>
+/* ═══════════════════════════════════════════════════════════
+   v61 · GEMISCHTER TRAINER → NOCHMAL-STAPEL
+   Falsch beantwortete (nicht leere) Trainer-Frage → die passende
+   Übungsaufgabe aus dem Kapitel kommt auf den Stapel (feste
+   Aufgaben-ID, Zuordnung über das Thema der Trainer-Frage).
+   Liegt sie schon auf dem Stapel, bleibt ihr Stand unverändert.
+   Speicherschlüssel unverändert (matheDQ_stack_v1).
+═══════════════════════════════════════════════════════════ */
+const MIX61 = {
+  'Lagemaße': 'ex:AS1-B', 'Modus': 'ex:AS1-B', 'Median': 'ex:AS1-B', 'Varianz': 'ex:AS1-C',
+  'Relative Häufigkeit': 'ex:AS1-E', 'Spannweite': 'as1-twf-q', 'Skalenniveau': 'as1-kat-g',
+  'Lagemaß & Skala': 'ex:AS1-H', 'Kreisdiagramm': 'as1-graf-p',
+  'Laplace / Schnittmenge': 'ex:AS2.1-D', 'Gegenereignis': 'ex:AS2.1-B', 'Bedingte Wahrscheinlichkeit': 'ex:AS2.1-C',
+  'Erwartungswert': 'as22-vert-a', 'Varianz einer Zufallsvariablen': 'as22-order-e',
+  'Binomialverteilung P(X=k)': 'ex:AS2.3-B', 'Erwartungswert Binomial': 'ex:AS2.3-E',
+  'Baumdiagramm ohne Zurücklegen': 'ex:BD-10', 'Mindestens-Aufgabe': 'as21-fehler-i',
+  'Ableitung': 'ex:3.3-A', 'Lineare Funktion': 'ex:3.1-A', 'Gewinnschwelle linear': 'ex:3.1-B',
+  'pq-Formel': 'ex:3.2-A', 'Gewinnmaximum': 'ex:3.3-C', 'Extremstelle kubisch': 'ex:3.3-D',
+  'Stückkosten': 'ex:3.3-F', 'Marktgleichgewicht': 'ex:3.1-C',
+  'Matrizenmultiplikation': 'ex:4.1-B', 'Matrizenformat': 'ex:4.1-A', 'Rohstoffbedarf': 'ex:4.2-A',
+  'Rohstoffstückkosten': 'ex:4.2-B', 'Skalarmultiplikation': 'ex:4.1-B', 'Erlösberechnung': 'ex:4.2-B'
+};
+function mix61ToStack(th) {
+  const u = MIX61[th];
+  try { if (!V46.order.length) v46Index(); } catch (e) {}
+  if (!u || !V46.units[u] || STK.items[u]) return;
+  STK.items[u] = { s: 0, n: v46Keys(u).length, t: Date.now() };
+  V46_ROUND[u] = false;
+  v46StkSave(); v46Badge();
+  v46Toast('🔁 Thema „' + th + '“: Übung <strong>' + V46.units[u].num + '</strong> liegt jetzt auf deinem Nochmal-Stapel.');
+}
+(function () {
+  const _rec61 = record;
+  record = function (id, ok) {
+    const r = _rec61.apply(this, arguments);
+    try {
+      const m = /^mix-(.*)-(\d+)$/.exec(String(id));
+      if (m && !ok) {
+        const i = +m[2], q = mixCur[i], el = document.getElementById('mqi-' + i);
+        if (q && q.th === m[1] && el && String(el.value).trim() !== '') mix61ToStack(q.th);
+      }
+    } catch (e) { console.warn('v61', e); }
+    return r;
+  };
+})();
+</script>
+
+<!--
+  ═══════════════════════════════════════════════════════════════
+  Mathe_JDBK_DQ_v61 · Änderungsprotokoll · 04.12.2026
+  Basis: v60
+  ═══════════════════════════════════════════════════════════════
+  - Gemischter Trainer → Nochmal-Stapel: Eine falsch beantwortete
+    Trainer-Frage legt die passende Übungsaufgabe aus dem Kapitel auf
+    den Stapel (Zuordnung MIX61: Thema → feste Aufgaben-ID, alle 32
+    Themen des MIXPOOL). Leere Antworten (z. B. nach „Alle prüfen“)
+    zählen nicht. Liegt die Aufgabe schon auf dem Stapel, bleibt ihr
+    Stand unverändert. Hinweis-Toast mit Thema und Aufgabennummer.
+  - Bisher (seit v46) wurden Trainer-Fragen vom Stapel ausgeschlossen.
+  - Kasten „Neu in Version 61“ mit Knöpfen zu Trainer und Stapel.
+  - Keine neuen Speicherschlüssel (matheDQ_stack_v1 unverändert).
+  ═══════════════════════════════════════════════════════════════
+-->
 
 <!--
   ═══════════════════════════════════════════════════════════════

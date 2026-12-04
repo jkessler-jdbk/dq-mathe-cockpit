@@ -1,7 +1,7 @@
 /* DQ-Mathe-Cockpit · Service Worker
    VERSION wird bei jeder neuen Cockpit-Version erhöht (app_aktualisieren.py).
    Dadurch erkennen die Handys das Update und zeigen „Jetzt aktualisieren“. */
-const VERSION = 'v60';
+const VERSION = 'v61';
 const CACHE = 'dq-mathe-cockpit-' + VERSION;
 const ASSETS = ['./', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
