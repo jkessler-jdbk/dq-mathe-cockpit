@@ -13,7 +13,7 @@
 <meta name="application-name" content="DQ-Mathe-Cockpit">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
-<title>Mathematik – Alle AS | JDBK · DQ · Kaufm. Fachabi · v61</title>
+<title>Mathematik – Alle AS | JDBK · DQ · Kaufm. Fachabi · v62</title>
 <style>
 /* v51 · Systemschriften statt Google Fonts (kein Abruf im Netz, funktioniert offline) */
 @font-face{font-family:'Source Sans 3';font-weight:300 500;font-style:normal;src:local('Segoe UI'),local('Helvetica Neue'),local('Roboto'),local('Arial')}
@@ -2023,7 +2023,7 @@ code, pre, .mono { font-family: 'JetBrains Mono', 'Courier New', monospace; }
     <div class="nav-link nav-sub" onclick="go('as5t1')" id="nl-as5t1"><span class="icon">📖</span> Theorie<span class="nav-badge" id="nb-as5t1"></span></div>
     <div class="nav-link nav-sub" onclick="go('as5x1')" id="nl-as5x1"><span class="icon">✏️</span> Übungen<span class="nav-badge" id="nb-as5x1"></span></div>
   </div>
-  <div class="nav-foot">Joseph-DuMont-Berufskolleg Köln<br>Doppelqualifikation · GHT / RET · Fachabi<br>Version 61</div>
+  <div class="nav-foot">Joseph-DuMont-Berufskolleg Köln<br>Doppelqualifikation · GHT / RET · Fachabi<br>Version 62</div>
 </nav>
 <div class="main">
 <div class="topbar">
@@ -9636,7 +9636,7 @@ RE = (7  4)
   Verweise auf YouTube-Inhalte erfolgen als externe Links; das JDBK ist nicht für die Inhalte Dritter verantwortlich.
   Erstellt von Jens Keßler. Nicht-kommerzielle Verwendung im schulischen Kontext.<br>
   📧 Hinweise und Korrekturen bitte an Jens Keßler. ·
-  <em>Version 61 · Stand: Dezember 2026 · Alle Angaben ohne Gewähr · Bildungsplan: <a href="https://www.berufsbildung.nrw.de" target="_blank" rel="noopener">berufsbildung.nrw.de</a></em><br>
+  <em>Version 62 · Stand: Dezember 2026 · Alle Angaben ohne Gewähr · Bildungsplan: <a href="https://www.berufsbildung.nrw.de" target="_blank" rel="noopener">berufsbildung.nrw.de</a></em><br>
   <strong>Hinweis zur Datenerhebung (AS1 · Kooperativ):</strong> Die dort vorgeschlagene Klassenumfrage erfasst ausschließlich anonyme, nicht-sensible Merkmale. Es werden keine Namen, keine besonderen Kategorien personenbezogener Daten (Art. 9 DSGVO) und keine Betriebsgeheimnisse erhoben; die Teilnahme ist freiwillig und die Erhebungsbögen werden nach der Auswertung vernichtet.
 </div>
 
@@ -18533,7 +18533,7 @@ function br57Later() { BR57.later = Date.now() + 10 * 60 * 1000; br57Check(); tr
    alle anderen Speicherschlüssel unverändert.
 ═══════════════════════════════════════════════════════════ */
 (function () {
-  const APP_VER = '61';
+  const APP_VER = '62';
   let inFrame = true; try { inFrame = window.self !== window.top; } catch (e) {}
   const HOSTED = /^https?:$/.test(location.protocol) && !window.claude && !inFrame;
   const STANDALONE = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
@@ -18674,6 +18674,19 @@ function mix61ToStack(th) {
 })();
 </script>
 
+<!--
+  ═══════════════════════════════════════════════════════════════
+  Mathe_JDBK_DQ_v62 · Änderungsprotokoll · 06.12.2026
+  Basis: v61
+  ═══════════════════════════════════════════════════════════════
+  - App: eigene App-Kennung. manifest.webmanifest "id" von "./" auf
+    "/dq-mathe-cockpit/" (die id wird gegen die Domain aufgelöst; "./"
+    war dieselbe Kennung wie bei der Pausenzeit-App auf
+    jkessler-jdbk.github.io → Chrome hat beide Apps vermischt).
+  - app_aktualisieren.py bricht ab, wenn die id nicht stimmt.
+  - Inhalte unverändert; Kasten „Neu in Version 61“ bleibt bewusst stehen.
+  ═══════════════════════════════════════════════════════════════
+-->
 <!--
   ═══════════════════════════════════════════════════════════════
   Mathe_JDBK_DQ_v61 · Änderungsprotokoll · 04.12.2026

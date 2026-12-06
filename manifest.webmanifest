@@ -3,7 +3,7 @@
   "short_name": "DQ-Mathe-Cockpit",
   "description": "Mathematik DQ am Joseph-DuMont-Berufskolleg Köln – selbstständig üben und auf die Abschlussprüfung vorbereiten.",
   "lang": "de",
-  "id": "./",
+  "id": "/dq-mathe-cockpit/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
